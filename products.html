@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stationery Glass</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="products">
+<div class="loader" id="loader"><span></span></div>
+<div class="app glass">
+<aside id="rail" class="rail"></aside>
+<div class="content">
+<header id="topbar"></header>
+<main class="page">
+
+<section class="stats" id="stats"></section>
+<section class="glass panel">
+ <div class="toolbar">
+  <div class="chips" id="chips"></div>
+  <input type="search" id="cari" placeholder="Search products...">
+  <select id="urut"><option value="nama">Nama A-Z</option><option value="hargaAsc">Harga termurah</option><option value="hargaDesc">Harga termahal</option><option value="stokAsc">Stok terendah</option><option value="stokDesc">Stok terbanyak</option></select>
+  <button class="btn" id="btnTambah">+ Add product</button>
+ </div>
+</section>
+<section class="pgrid" id="grid"></section>
+</main>
+</div>
+</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<script src="js/main.js"></script>
+<script src="js/products.js"></script>
+</body>
+</html>

@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stationery Glass</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="settings">
+<div class="loader" id="loader"><span></span></div>
+<div class="app glass">
+<aside id="rail" class="rail"></aside>
+<div class="content">
+<header id="topbar"></header>
+<main class="page">
+
+<section class="glass panel set">
+ <h3>Preferensi</h3>
+ <label for="sAdmin">Nama admin</label><input id="sAdmin">
+ <label for="sMin">Batas stok minimum</label><input id="sMin" type="number" min="1">
+ <p class="err" id="sErr"></p>
+ <div class="row"><button class="btn del" id="sReset">Reset data contoh</button><button class="btn" id="sSave">Simpan</button></div>
+</section>
+</main>
+</div>
+</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<script src="js/main.js"></script>
+
+</body>
+</html>

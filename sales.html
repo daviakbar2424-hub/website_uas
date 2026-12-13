@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stationery Glass</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="sales">
+<div class="loader" id="loader"><span></span></div>
+<div class="app glass">
+<aside id="rail" class="rail"></aside>
+<div class="content">
+<header id="topbar"></header>
+<main class="page">
+
+<section class="grid2">
+ <article class="glass panel">
+  <h3>Pilih Barang</h3>
+  <label for="pilih">Barang</label><select id="pilih"></select>
+  <p class="hint" id="info">Harga: -</p>
+  <label for="qty">Jumlah</label><input type="number" id="qty" min="1" value="1">
+  <p class="err" id="errItem"></p>
+  <button class="btn" id="btnAdd">+ Tambah ke keranjang</button>
+ </article>
+ <article class="glass panel">
+  <h3>Keranjang</h3>
+  <div class="tbl-wrap"><table><thead><tr><th>Barang</th><th>Harga</th><th>Qty</th><th>Subtotal</th><th></th></tr></thead><tbody id="cart"></tbody></table></div>
+  <div class="sum"><span>Total pembayaran</span><strong id="total">Rp 0</strong></div>
+  <label for="bayar">Uang pelanggan (Rp)</label><input type="number" id="bayar" min="0" placeholder="0">
+  <div class="sum"><span>Kembalian</span><strong id="kembali">Rp 0</strong></div>
+  <p class="err" id="errBayar"></p>
+  <button class="btn" id="btnProses">Proses transaksi</button>
+ </article>
+</section>
+</main>
+</div>
+</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<script src="js/main.js"></script>
+<script src="js/sales.js"></script>
+</body>
+</html>
